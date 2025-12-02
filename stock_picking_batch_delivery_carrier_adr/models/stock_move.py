@@ -6,7 +6,9 @@ from odoo import models, fields, api
 class StockMove(models.Model):
     _inherit="stock.move"
 
-    package_qty = fields.Integer()
+    package_qty = fields.Integer(
+        copy=False,
+    )
     packages_weight = fields.Float(
         compute="_compute_packages_weight",
         store=True

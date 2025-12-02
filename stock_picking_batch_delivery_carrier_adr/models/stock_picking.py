@@ -11,25 +11,29 @@ class StockPicking(models.Model):
         compute="_compute_package_qty",
         inverse="set_manual_field",
         store=True,
-        readonly=False
+        readonly=False,
+        copy=False
         )
     packages_weight = fields.Float(
         compute="_compute_packages_weight",
         inverse="set_manual_field",
         store=True,
-        readonly=False
+        readonly=False,
+        copy=False
         )
     adr_package_qty = fields.Integer(
         compute="_compute_package_qty",
         inverse="_set_adr_packages",
         store=True,
-        readonly=False
+        readonly=False,
+        copy=False
         )
     adr_packages_weight = fields.Float(
         compute="_compute_packages_weight",
         inverse="_set_adr_packages",
         store=True,
-        readonly=False
+        readonly=False,
+        copy=False
         )
 
     @api.depends('move_ids.package_qty')
