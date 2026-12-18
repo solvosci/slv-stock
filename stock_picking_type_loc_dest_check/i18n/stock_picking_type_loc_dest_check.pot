@@ -1,0 +1,83 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* stock_picking_type_loc_dest_check
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 15.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-17 13:51+0000\n"
+"PO-Revision-Date: 2026-12-17 13:51+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: stock_picking_type_loc_dest_check
+#: code:addons/stock_picking_type_loc_dest_check/models/stock_picking.py:0
+#, python-format
+msgid "- %(product)s: planned '%(planned)s', got '%(actual)s'"
+msgstr ""
+
+#. module: stock_picking_type_loc_dest_check
+#: model:ir.model.fields,field_description:stock_picking_type_loc_dest_check.field_stock_picking_type__check_location_dest
+msgid "Check Destination Location"
+msgstr ""
+
+#. module: stock_picking_type_loc_dest_check
+#: model:ir.model.fields,help:stock_picking_type_loc_dest_check.field_stock_picking__check_location_dest
+msgid ""
+"If checked, this transfer cannot be validated when the destination location "
+"of an operation differs from the one planned in its stock move (sublocations"
+" of the planned location are accepted). Defaults to the value of the "
+"operation type; only Inventory Managers can change it."
+msgstr ""
+
+#. module: stock_picking_type_loc_dest_check
+#: model:ir.model.fields,help:stock_picking_type_loc_dest_check.field_stock_picking_type__check_location_dest
+msgid ""
+"If checked, transfers of this operation type cannot be validated when the "
+"destination location of an operation differs from the one planned in its "
+"stock move (sublocations of the planned location are accepted)."
+msgstr ""
+
+#. module: stock_picking_type_loc_dest_check
+#: model:ir.model.fields,field_description:stock_picking_type_loc_dest_check.field_stock_picking__is_stock_manager
+msgid "Is Stock Manager"
+msgstr ""
+
+#. module: stock_picking_type_loc_dest_check
+#: model:ir.model.fields,field_description:stock_picking_type_loc_dest_check.field_stock_picking__check_location_dest
+msgid "Only Accept Planned Destination Location"
+msgstr ""
+
+#. module: stock_picking_type_loc_dest_check
+#: code:addons/stock_picking_type_loc_dest_check/models/stock_picking.py:0
+#, python-format
+msgid "Only Inventory Managers can change the destination location check."
+msgstr ""
+
+#. module: stock_picking_type_loc_dest_check
+#: model:ir.model,name:stock_picking_type_loc_dest_check.model_stock_picking_type
+msgid "Picking Type"
+msgstr ""
+
+#. module: stock_picking_type_loc_dest_check
+#: model:ir.model,name:stock_picking_type_loc_dest_check.model_stock_move_line
+msgid "Product Moves (Stock Move Line)"
+msgstr ""
+
+#. module: stock_picking_type_loc_dest_check
+#: model:ir.model,name:stock_picking_type_loc_dest_check.model_stock_picking
+msgid "Transfer"
+msgstr ""
+
+#. module: stock_picking_type_loc_dest_check
+#: code:addons/stock_picking_type_loc_dest_check/models/stock_picking.py:0
+#, python-format
+msgid ""
+"Transfer %(picking)s cannot be validated: its destination location check forbids a destination different from the planned one.\n"
+"%(details)s"
+msgstr ""
